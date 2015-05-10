@@ -1,0 +1,1 @@
+[Plano de Projeto SCRUM](https://github.com/7-BeatsSoundWare/7-Beats-Project/blob/master/1-Gerencia/1.02-Planejamento/PlanodeProjetoSCRUM.pdf)
