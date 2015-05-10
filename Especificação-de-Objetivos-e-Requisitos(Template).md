@@ -1,1 +1,1 @@
-Especificação de Objetivos e Requisitos(Template)
+[Especificação de Objetos e Requisitos(Template)](https://github.com/7-BeatsSoundWare/7-Beats-Project/blob/master/2-Projeto/2.02-Requisitos/TemplateEOR.pdf)
