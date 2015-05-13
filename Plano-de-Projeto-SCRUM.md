@@ -1,1 +1,1 @@
-[Plano de Projeto SCRUM](https://github.com/7-BeatsSoundWare/7-Beats-Project/blob/master/1-Gerencia/1.02-Planejamento/PlanodeProjetoSCRUM.pdf)
+[Plano de Projeto SCRUM](https://github.com/7-BeatsSoundWare/7-Beats-Project/blob/master/Projeto%20SCRUM/1-Ger%C3%AAncia/1.02-Planejamento/7BSW-PlanodeProjetoSCRUM.pdf)
